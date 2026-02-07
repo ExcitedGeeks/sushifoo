@@ -1,0 +1,17 @@
+[
+  {
+    "placeId": "ChIJG_aJ1xAXTIYROBLZbIJKqfI",
+    "name": "Sushi Maru Japanese Restaurant",
+    "address": "541 W McDermott Dr, Allen, TX 75013, USA",
+    "phone": "(469) 675-3008",
+    "website": "https://sushimarutx.com/?utm_source=google",
+    "googleMapsUrl": "https://maps.google.com/?cid=17485588952275030584",
+    "photoUrl": "https://maps.googleapis.com/maps/api/place/js/PhotoService.GetPhoto?1sAcnlKN1TF5KHdFmaXC1QevAhydQrbWJf2c-6AflI0NkRGRsHnqpefysauKqpsiM28IJiGMNSCVu8PXPkQroRr7gNw4C3IS93rh8B_g-qKc22Bu3Iv3b7c1iUB1c9ejNcPF04yHPX1XJHIkDQaHdK-VDsPAYlNB9O-LtwGpbZapkzRdrSdYJ6kmhRYTCSgpEu9HHX41hgJ0OMTQ4kWaOnDUAsgmxA7S5B3Q5n4E8kyLGNUk3V-2B6UHDwvgZvSVcW2PrqVT0cdzk6xnblgnis5jS8aytb2kKg0_NP-Q0sPTdsHmbw7g&3u400&5m1&2e1&callback=none&r_url=http%3A%2F%2Flocalhost%3A3000%2F&key=AIzaSyBtsIlhO8UI0FldHaG_ROXeai3t0jDOKr0&token=1956",
+    "lat": 33.1003256,
+    "lng": -96.6758574,
+    "businessRating": null,
+    "foodRating": null,
+    "visitDate": null,
+    "eelRollPrice": null
+  }
+]
